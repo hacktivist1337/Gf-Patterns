@@ -1,0 +1,7 @@
+{
+    "flags": "-HnraiE",
+    "patterns": [
+        "(^|[^a-z0-9_>$])(eval|assert|system|exec|shell_exec|passthru|popen|proc_open|pcntl_exec|create_function|call_user_func(_array)?|unserialize|extract|parse_str|move_uploaded_file|file_put_contents|file_get_contents|readfile|fopen|curl_init|simplexml_load_(string|file)|mysqli?_query|pg_query|unlink)[[:space:]]*\\([^)]*\\$",
+        "(include|require)(_once)?[[:space:]]*\\(?[^;]*\\$"
+    ]
+}

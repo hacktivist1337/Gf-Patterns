@@ -1,0 +1,8 @@
+{
+    "flags": "-iaE",
+    "patterns": [
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(price|prices|unit[_-]?price|amount|amt|total|subtotal|sub[_-]?total|grand[_-]?total|cost|fee|charge|tax|vat|tip|shipping|shipping[_-]?(cost|fee|price)?|currency|cur|rate|discount|discount[_-]?(code|amount|id)?|coupon|coupon[_-]?(code|id)?|promo|promo[_-]?code|voucher|voucher[_-]?code|gift[_-]?card|gift[_-]?code|referral|referral[_-]?code|ref[_-]?code|invite[_-]?code)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(qty|quantity|count|units|stock|points|credits|balance|wallet|deposit|withdraw|refund|bonus|reward|trial|plan|plan[_-]?id|package|subscription|tier|seats|vote|votes|rating)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "/(redeem|coupons?|vouchers?|promo|gift-?cards?|checkout|payments?|refunds?|transfers?|withdraw(al)?|topup|subscribe|upgrade|vote|claim|invite)([/?#]|$)"
+    ]
+}

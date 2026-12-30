@@ -1,0 +1,7 @@
+{
+    "flags": "-iaE",
+    "patterns": [
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(reset|reset[_-]?(token|code|key|password|link)?|password[_-]?reset|forgot|verify|verify[_-]?(token|code|email)?|verification[_-]?(token|code)?|confirm|confirm[_-]?(token|code|email)?|confirmation[_-]?(token|code)?|activation[_-]?(token|code|key)?|activate|otp|otp[_-]?code|pin|mfa|2fa|totp|sms[_-]?code|magic[_-]?(link|token)|invite[_-]?(token|code)?|invitation[_-]?(token|code)?|login[_-]?token|auth[_-]?code|remember[_-]?(me|token)?|new[_-]?(password|email)|old[_-]?password)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "/(forgot|reset|recover|change|set|update)[_-]?(my)?[_-]?(password|passwd|pwd|email|account)|/(verify|confirm|activate|magic-?link|otp|2fa|mfa|sso|invitations?)([/?#]|$)"
+    ]
+}

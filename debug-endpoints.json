@@ -1,0 +1,9 @@
+{
+    "flags": "-iaE",
+    "patterns": [
+        "/(cgi-bin|cgi|shell|cmd|console|exec|eval|wsman|struts[0-9]*)(/|\\?|$)",
+        "/actuator([/?#]|$)|/(heapdump|threaddump|httptrace|jolokia|hystrix\\.stream|autoconfig|configprops)([/?#]|$)",
+        "/(phpinfo|info|test|debug|i)\\.php([?#]|$)|/server-(status|info)([?#]|$)|/(elmah|trace)\\.axd",
+        "/(_profiler|_debugbar|_ignition|__debug__|telescope|horizon|debug/pprof|debug/default|rails/info|_cat|_cluster|metrics|nginx_status|wp-json|xmlrpc\\.php|console/login)([/?#]|$)"
+    ]
+}

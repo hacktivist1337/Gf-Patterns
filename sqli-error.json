@@ -1,0 +1,10 @@
+{
+    "flags": "-HnraiE",
+    "patterns": [
+        "you have an error in your sql syntax|check the manual that (corresponds|fits)|warning.{1,40}mysqli?_|mysqlsyntaxerrorexception|unknown column .{1,80} in|com\\.mysql\\.jdbc|PDOException|SQLSTATE\\[",
+        "postgresql.{1,40}error|warning.{1,40}pg_|unterminated quoted string|org\\.postgresql\\.util|npgsql\\.|syntax error at or near",
+        "ORA-[0-9]{5}|oracle error|quoted string not properly terminated|sql command not properly ended|oracle\\.jdbc",
+        "unclosed quotation mark|system\\.data\\.sqlclient|odbc sql server driver|sqlserver jdbc|microsoft ole db provider|incorrect syntax near|microsoft access driver|jet database engine",
+        "sqlite3?::|sqlite_error|sqlite3?\\.operationalerror|unrecognized token:|sqliteexception|db2 sql error|dynamic sql error|com\\.informix|org\\.h2\\.jdbc|org\\.hsqldb|sqlalchemy\\.exc|activerecord::statementinvalid|SequelizeDatabaseError|MongoError|MongoServerError"
+    ]
+}

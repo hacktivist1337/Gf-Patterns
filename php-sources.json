@@ -1,0 +1,6 @@
+{
+    "flags": "-HnraiE",
+    "patterns": [
+        "\\$_(GET|POST|REQUEST|COOKIE|FILES|SERVER|SESSION|ENV)([^A-Z]|$)|php://input|getallheaders[[:space:]]*\\(|filter_input[[:space:]]*\\("
+    ]
+}

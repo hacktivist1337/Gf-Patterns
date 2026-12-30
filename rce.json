@@ -1,0 +1,11 @@
+{
+    "flags": "-iaE",
+    "patterns": [
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(cmd|cmds|command|commands|command[_-]?line|exec|execute|exe|execution|run|run[_-]?cmd|shell|bash|sh|cli|terminal|console|system|popen|proc|process|daemon|cron|job|task|script)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(ping|ping[_-]?(host|ip)?|host|hostname|ip|ip[_-]?addr(ess)?|addr|target|traceroute|nslookup|dns|whois|port|interface)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(code|eval|assert|expr|expression|func|function|func[_-]?name|method|callback|arg|args|argument|arguments|param|params|option|options|opt|payload|input|data|class|invoke|call)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(do|action|step|feature|module|mod|plugin|load|read|query|jump|reg|req|log|print|upload|download|dir|path|file|filename|unzip|extract|convert|compress|backup|restore|install|update|build|deploy)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(template|format|filter|hook|event|trigger|rule|workflow|job[_-]?name)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*&)?[^=&]*=[^&]*(%3B|%7C|\\||`|%60|\\$\\(|%24%28|%26%26)[^&]*(id|whoami|sleep|ping|curl|wget|cat|nslookup|uname)([^a-z]|$)"
+    ]
+}

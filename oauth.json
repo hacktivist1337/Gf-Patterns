@@ -1,0 +1,7 @@
+{
+    "flags": "-iaE",
+    "patterns": [
+        "[?#](.*([?&;#[]|%3F|%26|%23|%5B))?(response[_-]?type|response[_-]?mode|client[_-]?id|client[_-]?secret|redirect[_-]?uri|grant[_-]?type|code[_-]?(challenge|verifier)|code[_-]?challenge[_-]?method|id[_-]?token(_hint)?|access[_-]?token|refresh[_-]?token|relaystate|samlrequest|samlresponse|post[_-]?logout[_-]?redirect[_-]?uri|login[_-]?hint|acr[_-]?values)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "/(oauth2?|openid(-connect)?|connect|oidc)(/v?[0-9.]+)?/(authori[sz]e|token|callback|userinfo|introspect|revoke|register|logout)|\\.well-known/(openid-configuration|oauth-authorization-server|jwks\\.json)"
+    ]
+}

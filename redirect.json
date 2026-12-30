@@ -1,0 +1,12 @@
+{
+    "flags": "-iaE",
+    "patterns": [
+        "[?#](.*([?&;#[]|%3F|%26|%23|%5B))?(redirect|redirects|redirect[_-]?(url|uri|to|link|page|path|after[_-]?log(in|out))?|redir|redir[_-]?(url|uri)?|redirecturl|redirecturi|rdr|rd|rurl|r[_-]?url|recurl|qurl|rit[_-]?url|r|u|u1|rt)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "[?#](.*([?&;#[]|%3F|%26|%23|%5B))?(return|returns|return[_-]?(url|uri|to|path|page|link)?|ret|ret[_-]?url|retour|back|back[_-]?(url|to|link)?|backurl|next|next[_-]?(url|page)?|continue|continue[_-]?(url|to)?|forward|forward[_-]?(url|to)?|fwd|successor)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "[?#](.*([?&;#[]|%3F|%26|%23|%5B))?(url|uri|link|links|link[_-]?(url|address)|href|src|source|location|loc|goto|go|go[_-]?to|to|out|out[_-]?url|dest|destination|destination[_-]?url|goto[_-]?url|request|dest[_-]?url|desturl|target|target[_-]?url|jump|jump[_-]?(url|to)?|open|view|show|window|navigation|nav|navigate|click|click[_-]?url|clickurl|exit|exit[_-]?url)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "[?#](.*([?&;#[]|%3F|%26|%23|%5B))?(login[_-]?(url|to|redirect)?|logout|logout[_-]?(url|redirect)?|post[_-]?logout[_-]?redirect[_-]?uri|success|success[_-]?(url|uri)?|fail(ure)?[_-]?url|error[_-]?url|cancel[_-]?url|callback|callback[_-]?(url|uri)?|cb[_-]?url|checkout|checkout[_-]?url|service|relaystate|state|origin|origin[_-]?url|originurl|ref|referer|referrer|reference|from[_-]?url|request[_-]?uri)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "[?#](.*([?&;#[]|%3F|%26|%23|%5B))?(domain|host|site|site[_-]?url|page|page[_-]?url|path|port|dir|folder|folder[_-]?url|file|file[_-]?(name|url)|load[_-]?(file|url)|[il]mage[_-]?url|img[_-]?url|pic|feed|html|data|val|validate|ext|action|action[_-]?url|sp[_-]?url|allinurl|burl|backto|q)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*[&;])?[^=&]+=(https?(:|%3A)|ftps?(:|%3A)|//|%2F%2F|https?%253A)",
+        "\\?(.*&)?[^=&]*=(%2F|/)(%5C|\\\\|%2F|/)"
+    ]
+}

@@ -1,0 +1,6 @@
+{
+    "flags": "-iaE",
+    "patterns": [
+        "^([a-z]+://)?([^/?#]*[.-])?(admin|administrator|api|app|auth|sso|login|vpn|remote|jenkins|ci|cd|build|git|gitlab|bitbucket|jira|confluence|grafana|kibana|elastic|prometheus|sonar|nexus|docker|registry|k8s|kube|argocd|test|testing|uat|qa|stage|staging|stg|preprod|pre-prod|sandbox|demo|beta|dev|devops|develop|development|internal|intranet|corp|private|staff|employee|portal|proxy|gateway|db|database|mysql|postgres|mongo|redis|backup|old|legacy|ftp|sftp|smtp|mail|webmail|dashboard|panel|cpanel|manage|manager|backend|upload|files|storage|s3|payment|pay|billing)[0-9]*[.-][^/]*"
+    ]
+}

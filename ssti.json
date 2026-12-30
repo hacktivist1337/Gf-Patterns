@@ -1,0 +1,10 @@
+{
+    "flags": "-iaE",
+    "patterns": [
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(template|templates|tpl|tmpl|template[_-]?(name|id|path|file|body|content)|email[_-]?template|mail[_-]?template|theme|skin|layout|render|renderer|engine|view|views|partial|block|widget|component)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(preview|preview[_-]?(text|html|content)?|content|contents|body|text|html|markup|markdown|message|msg|greeting|subject|title|heading|header|footer|signature|description|desc|comment|note|bio|label|caption)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(name|first[_-]?name|last[_-]?name|full[_-]?name|display[_-]?name|nick(name)?|username|id|activity|redirect|error|error[_-]?(msg|message)|status[_-]?message)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(expr|expression|formula|format|fmt|pattern|placeholder|variable|vars|macro|snippet|lang|locale)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*&)?[^=&]*=[^&]*(\\{\\{|%7B%7B|\\$\\{|%24%7B|#\\{|%23%7B|<%=|%3C%25)"
+    ]
+}

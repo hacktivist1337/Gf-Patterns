@@ -1,0 +1,6 @@
+{
+    "flags": "-HnraoE",
+    "patterns": [
+        "(^|[^A-Za-z0-9_$])(var|let|const)[[:space:]]+[A-Za-z0-9_$]+[[:space:]]*="
+    ]
+}

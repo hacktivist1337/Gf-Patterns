@@ -1,0 +1,14 @@
+{
+    "flags": "-iaE",
+    "patterns": [
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(id|ids|[ugpc]id|[a-z_]+_id|(user|product|prod|item|cat|category|article|news|post|page|order|customer|account|group|parent|thread|topic|city|event|store|shop|brand|member|section|blog|comment)id|user|users|user[_-]?name|uname|usr|login|name|role|roles|email|account)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(select|sel|query|sql|sqlquery|stmt|statement|where|from|table|tables|table[_-]?name|tbl|column|columns|col|cols|field|fields|row|rows|join|union|having|limit|offset|top|count|group|group[_-]?by)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(sort|sorts|sort[_-]?(by|order|dir|field|col|column|key)|order|orders|order[_-]?(by|dir|col|field)|orderby|dir|direction|asc|desc|sidx|sord)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(filter|filters|filter[_-]?(by|name|field|value)|search|searchword|search[_-]?(term|query|text|by|field|key)|q|qry|keyword|keywords|kw|term|find|s|criteria|condition|conditions|params|param|args)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(report|reports|results|result|fetch|update|delete|insert|process|sleep|string|number|num|no|key|val|value|code|sku|ref|slug)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(cat|category|category[_-]?name|catid|product|item|type|status|state|brand|color|size|price|min|max|min[_-]?price|max[_-]?price|artist|album|section|page|p|view|news|article|topic|thread|title|class|menu|nav|main|file|lang|register|reset|pass|password|first[_-]?name|last[_-]?name|page[_-]?no|per[_-]?page)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(date|start[_-]?date|end[_-]?date|begin[_-]?date|from[_-]?date|to[_-]?date|year|month|day|time|city|country|region|zip|zipcode|postcode|lat|lon|lng|latitude|longitude|radius)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\.(php|asp|aspx|jsp|cfm|do|action)\\?[^=&]+=[0-9]+(&|$)",
+        "\\?(.*&)?[^=&]*=[^&]*(%27|'|union(\\+|%20|/\\*)|select(\\+|%20|/\\*)|order(\\+|%20)by(\\+|%20))"
+    ]
+}

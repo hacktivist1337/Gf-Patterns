@@ -1,0 +1,6 @@
+{
+    "flags": "-HnraiE",
+    "patterns": [
+        "jinja2\\.exceptions|TemplateSyntaxError|UndefinedError|Twig_Error|Twig.{1,2}Error|freemarker\\.(core|template)|org\\.apache\\.velocity|TemplateProcessingException|org\\.thymeleaf|SmartyCompilerException|mako\\.exceptions|ActionView::Template::Error|Handlebars.{1,20}error|SpelEvaluationException|OgnlException"
+    ]
+}

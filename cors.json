@@ -1,0 +1,6 @@
+{
+    "flags": "-HnraiE",
+    "patterns": [
+        "Access-Control-Allow-(Origin|Credentials|Methods|Headers)"
+    ]
+}

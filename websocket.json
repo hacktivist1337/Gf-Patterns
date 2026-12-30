@@ -1,0 +1,7 @@
+{
+    "flags": "-iaE",
+    "patterns": [
+        "(^|[^a-z])wss?://",
+        "/(socket\\.io|sockjs|signalr|websocket|cable|ws)([/?#]|$)"
+    ]
+}

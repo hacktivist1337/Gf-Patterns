@@ -1,0 +1,7 @@
+{
+    "flags": "-HnraiE",
+    "patterns": [
+        "Application-Trace|Routing Error|DEBUG\"? ?[=:] ?True|Caused by:|stack ?trace:|Traceback \\(most recent|Werkzeug Debugger|Whoops, looks like|Whitelabel Error Page|Microsoft \\.NET Framework Version|Server Error in .{1,60} Application|java\\.lang\\.[a-z]+(Exception|Error)|phpinfo\\(\\)|<title>phpinfo",
+        "(fatal error|parse error|warning|notice)(</b>)?: .{1,200} on line (<b>)?[0-9]+|goroutine [0-9]+ \\[|panic: runtime error"
+    ]
+}

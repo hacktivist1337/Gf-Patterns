@@ -1,0 +1,9 @@
+{
+    "flags": "-iaE",
+    "patterns": [
+        "[?#](.*([?&;#[]|%3F|%26|%23|%5B))?(token|tokens|access[_-]?token|refresh[_-]?token|auth[_-]?token|id[_-]?token|session[_-]?token|api[_-]?token|private[_-]?token|bearer|jwt|auth|authorization|api[_-]?key|apikey|app[_-]?(key|secret)|access[_-]?key|secret|secret[_-]?key|client[_-]?secret|consumer[_-]?(key|secret)|private[_-]?key|password|passwd|passphrase|pass|pwd|credentials?|session|sessionid|session[_-]?id|jsessionid|phpsessid|sid|ssn|credit[_-]?card|card[_-]?(no|num|number)|cvv|iban|x-amz-(signature|credential|security-token)|awsaccesskeyid|signature|sig|sas|hmac)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        ";(jsessionid|phpsessid|sid)=",
+        "eyJ[a-z0-9_-]{8,}\\.eyJ[a-z0-9_-]{8,}",
+        "://[^/?#:@ ]+:[^/?#@ ]+@"
+    ]
+}

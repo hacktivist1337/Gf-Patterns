@@ -1,0 +1,7 @@
+{
+    "flags": "-HnraiE",
+    "patterns": [
+        "There isn't a GitHub Pages site here|NoSuchBucket|The specified bucket does not exist|No such app|herokucdn\\.com/error-pages/no-such-app|Fastly error: unknown domain|Sorry, this shop is currently unavailable|Repository not found",
+        "The feed has not been found|project not found|Do you want to register|Help Center Closed|This UserVoice subdomain is currently available|is not a registered InCloud YouTrack|The thing you were looking for is no longer here|404 Web Site not found|The deployment could not be found on Vercel|page not found.{1,40}netlify|Domain (mapping upgrade|is not configured)|Unrecognized domain|Please renew your subscription"
+    ]
+}

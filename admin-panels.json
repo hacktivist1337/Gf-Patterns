@@ -1,0 +1,6 @@
+{
+    "flags": "-iaE",
+    "patterns": [
+        "/(admin|administrator|adminer|admin[_-]?(panel|area|console|login|cp)|cpanel|whm|plesk|webmin|phpmyadmin|pma|phppgadmin|wp-admin|wp-login\\.php|manager/html|backoffice|back-office|backend|console|dashboard|controlpanel|moderator|superadmin|sysadmin|jenkins|grafana|kibana|prometheus|portainer|rabbitmq|sonarqube|airflow|argocd|keycloak|solr|nexus|gitlab)([/?#.]|$)"
+    ]
+}

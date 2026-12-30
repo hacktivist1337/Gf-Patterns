@@ -1,0 +1,7 @@
+{
+    "flags": "-HnraiE",
+    "patterns": [
+        "simplexml_load_string|xmlParseEntityDecl|xmlParseStartTag|failed to load external entity|start tag expected|SAXParseException|org\\.apache\\.xerces|content is not allowed in prolog|xml parsing error|error unmarshaling xml|not well-formed|REXML::ParseException|Nokogiri::XML|XMLSyntaxError|System\\.Xml\\.XmlException",
+        "XPathException|DOMXPath|xmlXPathEval|SimpleXMLElement::xpath|MS\\.Internal\\.Xml|XPathEvalError"
+    ]
+}

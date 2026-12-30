@@ -1,0 +1,6 @@
+{
+    "flags": "-iaE",
+    "patterns": [
+        "\\?(.*[&;])?[^=&]+=[^&]*\\.(jpe?g|gif|png|webp|svg|bmp|ico|tiff?|avif)(&|#|$)"
+    ]
+}

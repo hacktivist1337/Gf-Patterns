@@ -1,0 +1,7 @@
+{
+    "flags": "-iaE",
+    "patterns": [
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(access|admin|adm|root|superuser|debug|debug[_-]?mode|dbg|dev|development|test|testing|test[_-]?mode|sandbox|staging|env|environment|beta|preview|internal|trace|verbose|log[_-]?level|profiler|xdebug_session_start|xdebug_profile|phpstorm)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(edit|alter|modify|update|create|make|add|clone|copy|delete|remove|rename|reset|toggle|enable|disable|grant|revoke|approve|exec|execute|run|shell|load|cfg|config|conf|settings|setup|install|source|hidden|bypass|force|skip|override|feature|flag|maintenance|mock)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)"
+    ]
+}

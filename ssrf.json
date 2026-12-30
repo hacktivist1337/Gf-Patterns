@@ -1,0 +1,14 @@
+{
+    "flags": "-iaE",
+    "patterns": [
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(u|url|urls|uri|link|links|href|src|source|target|dest|destination|redirect|redirect[_-]?(url|uri|to)|continue|next|return|return[_-]?(url|to)|window|to|out|go|reference|ref|location|site|domain|host|hostname|port|ip|address|addr|server|upstream|backend|origin|endpoint|api|api[_-]?(url|host|endpoint)|base[_-]?url)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(callback|callback[_-]?url|webhook|webhook[_-]?(url|uri)|hook|hook[_-]?url|notify|notify[_-]?url|notification[_-]?url|ping|ping[_-]?url|postback|postback[_-]?url|ipn[_-]?url)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(proxy|proxy[_-]?url|fetch|fetch[_-]?url|load|load[_-]?url|request|req|open|navigation|navigate|visit|crawl|scrape|remote|remote[_-]?(url|file|host)|external|external[_-]?url|import|import[_-]?url|download|download[_-]?url|upload[_-]?url|from[_-]?url|file[_-]?url|media[_-]?url|content[_-]?url|resource|resource[_-]?url|data[_-]?url)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(img|image|img[_-]?(url|src)|image[_-]?(url|src)|avatar|avatar[_-]?url|picture|picture[_-]?url|photo[_-]?url|icon|icon[_-]?url|logo|logo[_-]?url|thumb|thumb[_-]?url|thumbnail|video[_-]?url|audio[_-]?url|favicon)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(file|filename|file[_-]?name|path|php_path|dir|folder|document|doc|pg|page|html|pdf|pdf[_-]?url|print[_-]?url|screenshot|render|render[_-]?url|convert|view|show|style|css|stylesheet|template|preview|preview[_-]?url)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(feed|feed[_-]?url|rss|rss[_-]?url|atom|xml|xml[_-]?url|wsdl|wsdl[_-]?url|schema|schema[_-]?url|sitemap|oembed|embed|embed[_-]?url|metadata[_-]?url|jwks?[_-]?(url|uri)|jku|x5u|issuer|openid[_-]?url|sso[_-]?url|saml[_-]?url)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(data|val|validate|validate[_-]?url|check|check[_-]?url|test[_-]?url|verify[_-]?url|service[_-]?url)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*[&;])?[^=&]+=(https?(:|%3A)|ftps?(:|%3A)|//|%2F%2F|https?%253A)",
+        "\\?(.*&)?[^=&]*=[^&]*(169\\.254\\.169\\.254|metadata\\.google\\.internal|127\\.0\\.0\\.1|localhost|gopher(:|%3A)|dict(:|%3A))"
+    ]
+}

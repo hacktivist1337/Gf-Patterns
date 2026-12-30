@@ -1,0 +1,11 @@
+{
+    "flags": "-iaE",
+    "patterns": [
+        "/\\.(git|svn|hg|bzr)(/|$)|/\\.(env|htpasswd|htaccess|npmrc|pypirc|netrc|dockercfg|dockerenv|DS_Store|bash_history|aws|ssh|kube|vscode|idea)([./?#_-]|$)",
+        "/(id_(rsa|dsa|ecdsa|ed25519)|known_hosts|authorized_keys|credentials(\\.json|\\.xml)?|service-?account[a-z0-9_-]*\\.json|client_secret[a-z0-9_.-]*\\.json|secrets?\\.(ya?ml|json|env|txt)|kubeconfig)([?#]|$)",
+        "/(wp-config|configuration|config|settings|database|db|local|parameters|application|appsettings|web|connections?)([._-][a-z0-9]+)*\\.(php[~.a-z0-9]*|config|ya?ml|json|ini|properties|xml|inc|bak|old|txt|py)([?#]|$)",
+        "/(docker-compose[a-z0-9._-]*\\.ya?ml|dockerfile|jenkinsfile|\\.gitlab-ci\\.yml|terraform\\.tfstate|composer\\.(json|lock)|package(-lock)?\\.json|yarn\\.lock|gemfile|requirements\\.txt|web-inf/web\\.xml|crossdomain\\.xml)([?#]|$)",
+        "\\.(sql|sqlite3?|db|mdb|dump|bak|backup|bkp|old|orig|save|swp|tfstate|tfvars|kdbx|ovpn|pem|key|pfx|p12|jks|keystore|ppk)(\\.(gz|zip|bz2|xz|7z))?([?#]|$)",
+        "/[^/?#]*(backup|dump|database|www|site|htdocs|source|old)[^/?#]*\\.(zip|rar|7z|tar|tgz|gz|bz2|war|jar)([?#]|$)"
+    ]
+}

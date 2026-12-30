@@ -1,0 +1,15 @@
+{
+    "flags": "-iaE",
+    "patterns": [
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(file|files|file[_-]?(name|path|url|id)?|filename|filepath|fname|fn|document|documents|doc|docs|docname|attachment|attach|media|asset|resource|res)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(path|paths|php_path|base[_-]?path|root[_-]?path|full[_-]?path|abs[_-]?path|real[_-]?path|local[_-]?path|src[_-]?path|dir|directory|dirname|folder|folder[_-]?(name|path|url)|root|basedir|subdir|location|loc|locate)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(include|includes|inc|incfile|include[_-]?(file|path)?|require|require[_-]?once|load|load[_-]?(file|url|page|template)|import|read|read[_-]?file|readfile|open|get[_-]?file|show[_-]?file|view[_-]?file|display|source|src|url|uri|link|remote)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(page|pages|pagename|page[_-]?(name|file|url)?|pg|p|content|contents|main|body|section|tab|nav|menu|show|view|views|display|mod|module|modules|controller|component|plugin|action|option|op|do|cmd|type|cat|site|board|detail|name|prefix|suffix|ext|date)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(template|templates|tpl|tmpl|template[_-]?(name|path|file)|layout|theme|skin|style|stylesheet|css|lang|language|locale|i18n)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(pdf|img|image|image[_-]?(path|file|name)|img[_-]?(path|src)|pic|picture|photo|thumb|avatar|icon|download|downloads|download[_-]?(file|path|url)|dl|export|report|log|logs|log[_-]?(file|path|name)|logfile|backup|archive|zip|conf|config|config[_-]?(file|path)|cfg|ini|settings|save|save[_-]?(path|as)?|upload|upload[_-]?(path|dir|file)|dest|destination|tmp|temp|session[_-]?file|script)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*&)?[^=&]*=[^&]*(\\.\\.(/|\\\\|%2f|%5c|%252f|%255c)|%2e%2e|%252e%252e|\\.\\.;/|%c0%ae)",
+        "\\?(.*&)?[^=&]*=(/|%2F|[a-z](:|%3A)(\\\\|/|%5C|%2F))?[^&]*(etc(/|%2F)passwd|proc(/|%2F)self|win\\.ini|boot\\.ini|web\\.config|WEB-INF|wp-config)",
+        "\\?(.*&)?[^=&]*=(php|file|zip|phar|data|expect|glob|jar|compress\\.zlib)(:|%3A)",
+        "\\?(.*[&;])?[^=&]+=[^&]*\\.(php[3-8]?|phtml|inc|asp|aspx|jsp|jspx|cfm|cgi|pl|py|rb|html?|tpl|twig|xml|ya?ml|json|ini|conf|cfg|config|log|txt|md|csv|sql|bak|env|pdf|docx?|xlsx?|zip|tar|gz)(%00[^&]*)?(&|#|$)"
+    ]
+}

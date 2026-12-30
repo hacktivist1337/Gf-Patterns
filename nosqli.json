@@ -1,0 +1,8 @@
+{
+    "flags": "-iaE",
+    "patterns": [
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(filter|query|where|selector|find|search|match|criteria|conditions?|aggregate|pipeline|projection|sort|user|username|login|email|pass|password|token|json)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?.*(\\[|%5B)(\\$|%24)(ne|eq|gte?|lte?|n?in|regex|where|exists|or|and|not|nor|expr|elemMatch)(\\]|%5D)",
+        "\\?.*(%24|\\$)(where|regex|ne|gt|expr|function)(%22|\"|%3A|:)"
+    ]
+}

@@ -1,0 +1,7 @@
+{
+    "flags": "-HnraiE",
+    "patterns": [
+        "location\\.(hash|search|href|pathname)|document\\.(URL|documentURI|baseURI|referrer|cookie)|window\\.name([^a-z]|$)|URLSearchParams|(local|session)Storage\\.getItem|history\\.state",
+        "addEventListener\\([[:space:]]*[\"']message[\"']|\\.onmessage[[:space:]]*=|postMessage[[:space:]]*\\([^)]*[\"']\\*[\"']"
+    ]
+}

@@ -1,0 +1,13 @@
+{
+    "flags": "-iaE",
+    "patterns": [
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(id|ids|[ugpc]id|guid|uuid|pk|oid|rid|sid|tid|mid|aid|bid|eid|fid|did|nid|vid|ref_?id|obj(ect)?[_-]?id)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(user|users|usr|user[_-]?(id|name|no|num|key)|uname|username|member|member[_-]?(id|no)|owner|owner[_-]?id|author|author[_-]?id|creator[_-]?id)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(account|accounts|acct|acct?[_-]?(id|no|num)|account[_-]?(id|no|num|number)|customer[_-]?(id|no)?|client[_-]?(id|no)|contact[_-]?id|employee[_-]?id|emp[_-]?id|patient[_-]?id|student[_-]?id|tenant[_-]?id)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(org|org[_-]?id|organi[sz]ation[_-]?id|company[_-]?id|team[_-]?id|group|group[_-]?id|workspace[_-]?id|project[_-]?id|profile|profile[_-]?id|role[_-]?id)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(number|num|no|nr|key|keys|email|e?mail[_-]?id|phone|msisdn)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(order|orders|order[_-]?(id|no|num|number|ref)|invoice|invoice[_-]?(id|no|num|number)|inv[_-]?id|payment[_-]?id|transaction[_-]?id|trans?[_-]?id|txn?[_-]?id|receipt[_-]?(id|no)?|cart[_-]?id|basket[_-]?id|booking[_-]?(id|ref)?|reservation[_-]?id|ticket[_-]?(id|no)?|subscription[_-]?id|shipment[_-]?id|address[_-]?id|card[_-]?id)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(doc|docs|doc[_-]?id|document[_-]?id|file|file[_-]?id|attachment[_-]?id|media[_-]?id|image[_-]?id|photo[_-]?id|folder[_-]?id|report|report[_-]?id|export[_-]?id|edit|record|record[_-]?id|row[_-]?id|item[_-]?id|product[_-]?id|post[_-]?id|comment[_-]?id|message[_-]?id|msg[_-]?id|thread[_-]?id|conversation[_-]?id|chat[_-]?id|note[_-]?id|event[_-]?id|session[_-]?id|form[_-]?id|page[_-]?id|case[_-]?id|job[_-]?id)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "/(users?|accounts?|customers?|clients?|members?|profiles?|orders?|invoices?|payments?|transactions?|tickets?|messages?|documents?|docs?|files?|attachments?|reports?|projects?|teams?|groups?|orgs?|organi[sz]ations?|tenants?|bookings?|carts?|addresses|subscriptions?)/([0-9]+|[0-9a-f]{24}|[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})([/?#]|$)"
+    ]
+}

@@ -1,0 +1,8 @@
+{
+    "flags": "-HnraoiE",
+    "patterns": [
+        "[a-z0-9.-]+\\.s3([.-](dualstack\\.)?[a-z0-9-]+)?\\.amazonaws\\.com(\\.cn)?|s3([.-][a-z0-9-]+)?\\.amazonaws\\.com/[a-z0-9._-]+|s3://[a-z0-9._-]+|[a-z0-9.-]+\\.s3-website[.-][a-z0-9-]+\\.amazonaws\\.com|arn:aws:s3:::[a-z0-9._-]+",
+        "storage\\.(googleapis|cloud\\.google)\\.com/[a-z0-9._-]+|[a-z0-9._-]+\\.storage\\.googleapis\\.com|gs://[a-z0-9._-]+|[a-z0-9-]+\\.appspot\\.com|[a-z0-9-]+\\.firebaseio\\.com|[a-z0-9-]+\\.firebasestorage\\.app|[a-z0-9.-]+\\.firebasedatabase\\.app",
+        "[a-z0-9]{3,24}\\.(blob|file|table|queue|dfs)\\.core\\.windows\\.net|[a-z0-9.-]+\\.digitaloceanspaces\\.com|[a-z0-9.-]+\\.r2\\.(cloudflarestorage\\.com|dev)|[a-z0-9.-]+\\.aliyuncs\\.com|[a-z0-9.-]+\\.backblazeb2\\.com|[a-z0-9.-]+\\.wasabisys\\.com|[a-z0-9-]+\\.supabase\\.co|[a-z0-9-]+\\.cloudfront\\.net"
+    ]
+}

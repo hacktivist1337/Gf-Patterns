@@ -1,0 +1,6 @@
+{
+    "flags": "-HnraiE",
+    "patterns": [
+        "<input[^>]+type=[\"']?file|multipart/form-data"
+    ]
+}

@@ -1,0 +1,6 @@
+{
+    "flags": "-iaE",
+    "patterns": [
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(callback|cb|jsonp|jsoncallback|json[_-]?callback|jsonp[_-]?callback|jcb|jsonpcb|cbfn|cb[_-]?name|callback[_-]?(name|fn|func|function)|jsfunc|onload)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)"
+    ]
+}

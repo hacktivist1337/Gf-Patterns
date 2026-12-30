@@ -1,0 +1,9 @@
+{
+    "flags": "-HnraiE",
+    "patterns": [
+        "\\.(inner|outer)HTML[[:space:]]*\\+?=|insertAdjacentHTML[[:space:]]*\\(|document\\.write(ln)?[[:space:]]*\\(|dangerouslySetInnerHTML|v-html=|bypassSecurityTrust|createContextualFragment|\\.srcdoc[[:space:]]*=",
+        "(^|[^a-z0-9_])eval[[:space:]]*\\(|new[[:space:]]+Function[[:space:]]*\\(|set(Timeout|Interval)[[:space:]]*\\([[:space:]]*[\"'`]",
+        "\\$\\([^)]*location\\.|\\.(html|append|prepend|after|before|parseHTML|globalEval)\\([^)]*(location|hash|search|param|data)",
+        "(location|location\\.href)[[:space:]]*=[^=]|location\\.(assign|replace)[[:space:]]*\\(|window\\.open[[:space:]]*\\("
+    ]
+}

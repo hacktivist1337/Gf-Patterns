@@ -1,0 +1,7 @@
+{
+    "flags": "-iaE",
+    "patterns": [
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(__proto__|constructor|prototype|merge|extend|assign|defaults?|options?|config|settings|params|json)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?.*(__proto__|%5F%5Fproto%5F%5F|constructor(\\.|\\[|%5B|%2E)prototype)"
+    ]
+}

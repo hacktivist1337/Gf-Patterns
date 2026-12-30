@@ -1,0 +1,8 @@
+{
+    "flags": "-iaE",
+    "patterns": [
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(__viewstate|__viewstategenerator|__eventvalidation|viewstate|javax\\.faces\\.viewstate|object|obj|serialized|serialize|serialise|unserialize|deserialize|pickle|marshal|session[_-]?data|state[_-]?data|bean|blob)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*&)?[^=&]*=(rO0AB|rO0%2B|H4sIA|aced0005|AAEAAAD|gASV|gAN|BAh|TzoxO|YTo[0-9x])",
+        "\\?(.*&)?[^=&]*=(O|a|s|C)(:|%3A)[0-9]+(:|%3A)"
+    ]
+}

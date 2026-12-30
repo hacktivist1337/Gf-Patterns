@@ -1,0 +1,7 @@
+{
+    "flags": "-iaE",
+    "patterns": [
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(xml|xml[_-]?(data|body|input|file|content|string|doc|payload|request)?|soap|soap[_-]?(body|action|request)?|wsdl|xsd|xsl|xslt|dtd|schema|svg|rss|feed|atom|sitemap|saml|samlrequest|samlresponse|import|import[_-]?file|gpx|kml|plist|opml)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "(\\?wsdl|\\?singlewsdl|\\?xsd=|xmlrpc\\.php|/soap(/|\\?|$)|/services?/[^/?]+\\?|\\.(asmx|svc|wsdl|xsd|dtd)([/?#]|$)|/saml2?(/|\\?|$)|/(acs|sso)(/|\\?|$))"
+    ]
+}

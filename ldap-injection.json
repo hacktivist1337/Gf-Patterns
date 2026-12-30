@@ -1,0 +1,7 @@
+{
+    "flags": "-iaE",
+    "patterns": [
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(dn|cn|ou|uid|basedn|base[_-]?dn|bind[_-]?dn|search[_-]?base|ldap|ldap[_-]?(filter|query|user|host)|samaccountname|memberof|objectclass|distinguishedname|givenname)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(user|username|uname|login|name|group|department|dept|employee|member|mail|filter|search|directory)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)"
+    ]
+}

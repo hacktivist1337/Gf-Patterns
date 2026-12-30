@@ -1,0 +1,15 @@
+{
+    "flags": "-iaE",
+    "patterns": [
+        "[?#](.*([?&;#[]|%3F|%26|%23|%5B))?(q|s|k|l|p|qs|query|search|searchword|search[_-]?(term|query|text|key)|keyword|keywords|kw|term|terms|find|text|txt|string|str|val|value)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "[?#](.*([?&;#[]|%3F|%26|%23|%5B))?(name|first[_-]?name|last[_-]?name|full[_-]?name|user|username|nick(name)?|email|e-?mail|emailto|mail|password|phone|address|city|company)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "[?#](.*([?&;#[]|%3F|%26|%23|%5B))?(title|subject|heading|message|msg|comment|comments|content|body|html|desc|description|note|bio|feedback|review|summary|label|caption|tag|tags)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "[?#](.*([?&;#[]|%3F|%26|%23|%5B))?(error|err|error[_-]?(msg|message|description|code)|alert|notice|info|warning|status|success|reason|debug)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "[?#](.*([?&;#[]|%3F|%26|%23|%5B))?(callback|cb|jsonp|jsoncallback|jsonpcallback|function|func|handler)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "[?#](.*([?&;#[]|%3F|%26|%23|%5B))?(url|uri|u|link|href|src|source|img|image|immagine|redirect|redirect[_-]?(url|uri|to)|redir|return|return[_-]?(url|to)|next|goto|continue|ref|referer|referrer|back|back[_-]?url|dest)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "[?#](.*([?&;#[]|%3F|%26|%23|%5B))?(id|item|item[_-]?id|page|page[_-]?id|category|category[_-]?id|cat|catid|list[_-]?type|type|view|action|mode|tab|section|step|style|class|theme|color|lang|language|locale|country|currency|format|preview|template)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "[?#](.*([?&;#[]|%3F|%26|%23|%5B))?(year|month|day|date|begin[_-]?date|end[_-]?date|start[_-]?date|sort|order|filter)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "[?#](.*([?&;#[]|%3F|%26|%23|%5B))?(api|api[_-]?key|key|token|csrf[_-]?token|unsubscribe[_-]?token|state|nonce|data|json|xml|payload|utm_(source|medium|campaign|term|content))(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "[?#](.*&)?[^=&]*=[^&]*(<|%3C|%253C|javascript(:|%3A)|onerror(=|%3D)|onload(=|%3D))"
+    ]
+}

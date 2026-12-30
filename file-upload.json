@@ -1,0 +1,7 @@
+{
+    "flags": "-iaE",
+    "patterns": [
+        "\\?(.*([?&;[]|%3F|%26|%5B))?(upload|uploads|upload[_-]?(file|url|path|dir|type|id)?|uploadfile|filedata|file[_-]?(data|type|ext|upload)|attachment|attachments|avatar|photo|picture|mime|mime[_-]?type|content[_-]?type|max[_-]?file[_-]?size)(\\]|%5D|\\[[^=&]*|%5B[^=&]*)?(=|%3D)",
+        "/([a-z0-9_-]*(upload|uploader|filemanager|file-manager|elfinder|kcfinder|ckfinder|plupload|uploadify|dropzone|webuploader)[a-z0-9_-]*|attachments?|import)([/?#.]|$)"
+    ]
+}

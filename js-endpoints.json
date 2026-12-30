@@ -1,0 +1,6 @@
+{
+    "flags": "-HnraoE",
+    "patterns": [
+        "[\"'`](https?://[^\"'`[:space:]<>]+|/[A-Za-z0-9_-][^\"'`[:space:]<>]*|[A-Za-z0-9_-]+/[A-Za-z0-9_/.-]+\\.(php|aspx?|jsp|json|action|do|cgi)(\\?[^\"'`]*)?)[\"'`]"
+    ]
+}
