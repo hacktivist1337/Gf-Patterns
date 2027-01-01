@@ -1,0 +1,7 @@
+{
+    "flags": "-iaE",
+    "patterns": [
+        "(^|/)(swagger|openapi|asyncapi|redoc|rapidoc|postman|api[-_]?(docs?|documentation|specs?|reference|explorer|schema))([/?#._-]|$)",
+        "(^|[/._-])(swagger|openapi|asyncapi|schema|postman[-_]?collection)[^/?#]*\\.(json|ya?ml)([?#]|$)|\\.(wadl|wsdl|raml|proto|graphqls?)([?#]|$)|[?&](wsdl|singlewsdl|wadl)([=&#]|$)"
+    ]
+}
