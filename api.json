@@ -1,0 +1,10 @@
+{
+    "flags": "-iaP",
+    "patterns": [
+        "(^|/)([a-z0-9]+[-_]|_|[a-z0-9]+)?apis?([-_.]?v?[0-9]{1,3}(\\.[0-9]+)*)?(\\.(php|aspx?|jsp|cgi|do))?([/?#]|$)",
+        "^((?!(^|/)(assets|static|images?|img|css|js|fonts|media|uploads|dist|themes|vendor|docs|book)/)[^?#])*(^|/)v[0-9]{1,3}(\\.[0-9]+)*((alpha|beta|rc)[0-9]*)?([/?#]|$)",
+        "(^|/)(_?graphql|graphiql|gql)([-_](ws|api|playground|explorer|console))?(\\.php)?([/?#]|$)",
+        "(^|/)((json|xml|t|g)?[-_]?rpc|rest([-_]?(services?|v[0-9]+))?|soap|odata|(admin-)?ajax|wss?|websocket|web[-_]?services?|socket\\.io|signalr|wp-json|_vti_bin)(\\.(php|aspx?|jsp))?([/?#]|$)",
+        "(^|/)services/(data|apexrest|soap|async)/|(^|/)\\.netlify/functions/|(^|/)actuator([/?#]|$)|\\.(asmx|ashx|svc)([/?#]|$)|[?&]rest_route="
+    ]
+}

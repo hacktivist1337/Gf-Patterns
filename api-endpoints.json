@@ -1,7 +1,0 @@
-{
-    "flags": "-iaE",
-    "patterns": [
-        "/api([/?#]|$)|/v[0-9]+(\\.[0-9]+)?/|/rest([/?#]|$)|/(ajax|rpc|jsonrpc|odata|webservice|ws|internal-?api)([/?#]|$)",
-        "/(swagger|swagger-ui|openapi|api-docs|redoc|apidocs?|postman)([/?#._-]|$)|\\.(wadl|wsdl)([?#]|$)|/v[23]/api-docs"
-    ]
-}
